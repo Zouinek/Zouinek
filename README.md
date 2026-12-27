@@ -13,6 +13,6 @@ React · TypeScript · Supabase (PostgreSQL) · Cloudflare. Built with AI-assist
 
 **Stack:** Java · Spring Boot · PostgreSQL · Kafka · Docker · Kubernetes · GitHub Actions
 
-**Looking for:** a Internship or working student position in backend development (Java) from 2027, in Germany or remote.
+**Looking for:** an internship or working student position in backend development (Java) from 2027, in Germany or remote.
 
 📫 [LinkedIn](https://www.linkedin.com/in/aymen-zouinek)
